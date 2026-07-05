@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ringly - ร้านแหวนออนไลน์พรีเมียม จำหน่ายแหวนแต่งงาน แหวนหมั้น แหวนคู่รัก แหวนแฟชั่น และคอลเลกชันเงินแท้ มินิมอล เรียบหรู">
+  <meta name="keywords" content="แหวนแต่งงาน, แหวนคู่รัก, แหวนแฟชั่น, แหวนหมั้น, แหวนมินิมอล, แหวนเงินแท้, Ringly">
+  <meta name="author" content="Ringly Shop">
+  <title>Ringly 💍 | ค้นพบแหวนที่สมบูรณ์แบบของคุณ - Find Your Perfect Ring</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== */ -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span>Ringly</span>💍
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#" class="nav-link active">หน้าแรก</a>
+        <a href="#products" class="nav-link">สินค้า</a>
+        <a href="#about" class="nav-link">เกี่ยวกับเรา</a>
+        <a href="#contact" class="nav-link">ติดต่อ</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="เปลี่ยนโหมดสี">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="cart-icon-btn" id="cart-toggle-btn" aria-label="ดูตะกร้าสินค้า">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="เปิดเมนู">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== */ -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tagline">Premium Collection</span>
+        <h1 class="hero-title">Find Your <br>Perfect Ring 💍</h1>
+        <p class="hero-description">
+          ค้นพบแหวนที่สะท้อนตัวตนและความรักของคุณ ด้วยดีไซน์มินิมอล เรียบหรู และประณีต 
+          ที่รังสรรค์ด้วยวัสดุคุณภาพสูงเพื่อช่วงเวลาที่มีความหมายที่สุดในชีวิตคุณ
+        </p>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">
+            <i class="fa-solid fa-shopping-bag"></i> ช้อปเลย
+          </a>
+          <a href="#products" class="btn btn-secondary" onclick="filterCategory('Fashion Rings', this)">
+            คอลเลกชันใหม่ ✨
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-bg"></div>
+        <img src="assets/hero_ring.png" alt="Ringly Premium Ring Collection" class="hero-img" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CATEGORY SECTION
+       ========================================================================== */ -->
+  <section class="categories-section">
+    <div class="container">
+      <h2 class="section-title">Shop by Category</h2>
+      <p class="section-subtitle">เลือกซื้อสินค้าตามหมวดหมู่ที่คุณสนใจ</p>
+      
+      <div class="categories-container" id="category-pills">
+        <button class="category-pill active" onclick="filterProducts('all', this)">
+          ✨ ทั้งหมด
+        </button>
+        <button class="category-pill" onclick="filterProducts('Minimal Rings', this)">
+          💖 Minimal Rings
+        </button>
+        <button class="category-pill" onclick="filterProducts('Couple Rings', this)">
+          💍 Couple Rings
+        </button>
+        <button class="category-pill" onclick="filterProducts('Fashion Rings', this)">
+          🌸 Fashion Rings
+        </button>
+        <button class="category-pill" onclick="filterProducts('Silver Collection', this)">
+          ⭐ Silver Collection
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FEATURED PRODUCTS
+       ========================================================================== */ -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROMOTION BANNER
+       ========================================================================== */ -->
+  <section class="promo-section">
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-content">
+          <span class="promo-badge">โปรโมชั่นพิเศษ</span>
+          <h2 class="promo-title">New Collection -20% <br>This Week Only 💖</h2>
+          <p class="promo-text">ต้อนรับคอลเลกชันใหม่ด้วยข้อเสนอสุดพิเศษ รับส่วนลด 20% สำหรับสินค้าที่ร่วมรายการตั้งแต่วันนี้ถึงสิ้นเดือนนี้เท่านั้น</p>
+          <a href="#products" class="btn btn-secondary">
+            ช้อปคอลเลกชันนี้ <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT & BRAND STORY
+       ========================================================================== */ -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <h2 class="section-title">ทำไมต้อง Ringly?</h2>
+      <p class="section-subtitle">เราส่งมอบมากกว่าแค่เครื่องประดับ แต่คือของขวัญแห่งความทรงจำที่ดีที่สุด</p>
+      
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="about-card-icon">💎</span>
+          <h3 class="about-card-title">Premium Materials</h3>
+          <p class="about-card-text">ผลิตจากวัสดุพรีเมียม ทั้งทองคำขาว ทองแท้ และเงินสเตอร์ลิง 925 ปราศจากสารที่ก่อให้เกิดการระคายเคือง</p>
+        </div>
+        <div class="about-card">
+          <span class="about-card-icon">📏</span>
+          <h3 class="about-card-title">Custom Fit Size</h3>
+          <p class="about-card-text">บริการสั่งทำแหวนตามขนาดนิ้วของคุณโดยเฉพาะ เพื่อความพอดีและสวมใส่สบายที่สุดในทุกวัน</p>
+        </div>
+        <div class="about-card">
+          <span class="about-card-icon">🎁</span>
+          <h3 class="about-card-title">Gift Ready Box</h3>
+          <p class="about-card-text">จัดส่งพร้อมกล่องกำมะหยี่หรูหรา และการ์ดอวยพรเขียนมือ เหมาะสำหรับส่งมอบเป็นของขวัญทันที</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SHOPPING CART DRAWER (SLIDE-OUT)
+       ========================================================================== */ -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>
+        <i class="fa-solid fa-bag-shopping"></i> ตะกร้าสินค้าของคุณ
+      </h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="ปิดตะกร้าสินค้า">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    
+    <div class="cart-items-container" id="cart-items-container">
+      <!-- Dynamic cart items rendered by JS -->
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">ยอดรวมทั้งหมด</span>
+        <span class="cart-total-val" id="cart-total-val">0฿</span>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">
+        ดำเนินการสั่งซื้อสินค้า <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== */ -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-info-col">
+        <h4>Ringly 💍</h4>
+        <p>"Simple rings, meaningful moments." เราเชื่อว่าความรักมักจะถูกสื่อผ่านความเรียบง่ายและยั่งยืน</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+          <a href="#" class="social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-col">
+        <h5>สินค้าแนะนำ</h5>
+        <ul class="footer-links">
+          <li><a href="#products" class="footer-link" onclick="filterCategory('Minimal Rings')">แหวนมินิมอล</a></li>
+          <li><a href="#products" class="footer-link" onclick="filterCategory('Couple Rings')">แหวนคู่รัก</a></li>
+          <li><a href="#products" class="footer-link" onclick="filterCategory('Fashion Rings')">แหวนแฟชั่น</a></li>
+          <li><a href="#products" class="footer-link" onclick="filterCategory('Silver Collection')">เครื่องเงินแท้</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links-col">
+        <h5>ติดต่อสอบถาม</h5>
+        <ul class="footer-links">
+          <li><span class="footer-link"><i class="fa-solid fa-phone"></i> 02-123-4567</span></li>
+          <li><span class="footer-link"><i class="fa-solid fa-envelope"></i> contact@ringly.com</span></li>
+          <li><span class="footer-link"><i class="fa-brands fa-line"></i> @ringly</span></li>
+          <li><span class="footer-link"><i class="fa-solid fa-location-dot"></i> กรุงเทพฯ, ประเทศไทย</span></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="footer-copyright">&copy; 2026 Ringly. All rights reserved.</p>
+      <p>Made with 💖 for elegant moments.</p>
+    </div>
+  </footer>
+
+  <!-- Javascript -->
+  <script src="app.js"></script>
+</body>
+</html>
